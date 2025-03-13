@@ -86,7 +86,12 @@ npx newman run postman/Serverest.postman_collection.json \
 </ul>
 <hr>
 <h2>🔄 <strong>CI/CD com GitHub Actions</strong></h2>
-<p>O projeto roda automaticamente testes no GitHub Actions após cada push ou pull request.</p>
+<p>O pipeline de **CI/CD** do projeto está configurado para executar nos seguintes momentos:
+
+✅ **A cada 1 hora** *(para monitoramento contínuo da API)*  
+✅ **Sempre que houver um push na branch `main`** *(validação contínua do código)*  
+✅ **Sempre que um pull request for aberto para `main`** *(garantindo qualidade antes do merge)*  
+✅ **Manual, via GitHub Actions** *(para execução sob demanda)*  </p>
 <p><strong>Artefatos disponíveis após cada execução:</strong></p>
 <ul>
 <li>Relatório HTML (<code>report.html</code>)</li>
